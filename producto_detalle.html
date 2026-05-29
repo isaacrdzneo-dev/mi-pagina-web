@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Detalle Producto - Kaleta</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <img src="images/logo.png" alt="Kaleta Logo" class="logo" draggable="false" oncontextmenu="return false;">
+  <h1>KALETA IMPORTACIONES</h1>
+</header>
+
+<main>
+  <div class="detalle-producto-container" id="detalle-container">
+    <!-- Contenido generado dinámicamente -->
+  </div>
+</main>
+
+<footer>
+  <div class="footer-container">
+    <p>© 2026 Kaleta Importaciones. Todos los derechos reservados.</p>
+    <p>Email: info@kaletaimportaciones.com</p>
+    <div class="redes">
+      <a href="https://www.facebook.com/" target="_blank">Facebook</a> |
+      <a href="https://www.instagram.com/" target="_blank">Instagram</a> |
+      <a href="https://x.com/" target="_blank">Twitter</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+const productos = [
+  {
+    id:1,
+    nombre:"AIRPODS PRO 2 (2ª GENERACIÓN)",
+    precio:"S/.100.00",
+    marca:"Apple",
+    descripcion:`🎧✨ ¡Vive el sonido al máximo con los AirPods Pro! ✨🎧
+✅ Cancelación Activa de Ruido para aislarte del mundo
+✅ Modo Ambiente adaptable para escuchar lo importante
+✅ Audio espacial envolvente 🎵
+✅ Resistentes al agua y sudor 💦
+✅ Hasta 30 horas de batería 🔋
+✅ Estuche MagSafe con parlante y búsqueda inteligente 📍
+🔥 Comodidad, tecnología y sonido premium en tus oídos. 🔥`,
+    imagenes:["images/producto1.png","images/producto1_2.png","images/producto1_3.png","images/producto1_4.png"]
+  },
+  {
+    id:2,
+    nombre:"AIRPODS PRO 3", 
+    precio:"S/.140.00", 
+    marca:"Apple", 
+    descripcion:`🎧¡Lleva tu experiencia de audio a otro nivel con los AirPods Pro 3!🚀🎧
+✅ Hasta 4 veces más Cancelación Activa de Ruido 🔇
+✅ Audio Adaptativo y modo Ambiente inteligente 🌍
+✅ Audio Espacial personalizado con seguimiento dinámico 🎶
+✅ Detección de frecuencia cardiaca durante entrenamientos ❤️🏋️
+✅ Traducción en Vivo para comunicarte sin límites 🌐
+✅ Hasta 8 horas de reproducción con una sola carga 🔋
+✅ Aislamiento de Voz para llamadas más claras 🎙️
+🔥 Tecnología avanzada, sonido premium y funciones inteligentes en tus oídos. 🔥`,
+    imagenes:["images/producto2.png","images/producto2_2.png","images/producto2_3.png","images/producto2_4.png"]
+  },
+  {
+    id:3,
+    nombre:"CARGADOR PORTÁTIL MAGSAFE 20,000 MAH PARA IPHONE", 
+    precio:"S/.100.00", 
+    marca:"Apple", 
+    descripcion:`¿Te quedas sin batería en el peor momento? ⚡
+
+Lleva tu energía a donde vayas con nuestra batería MagSafe de alta capacidad.
+
+Características principales:
+✅ Capacidad: 20,000 mAh
+✅ Carga inalámbrica MagSafe
+✅ Compatible con iPhone 8 hasta el 17
+✅ Compatible con Android con carga inalámbrica
+✅ Carga por cable USB-C a Lightning y USB-C a USB-C
+✅ Medidas: 9.5 × 6.4 × 2 cm
+✅ Producto nuevo, sellado y con garantía 
+
+Instrucciones de uso:
+📌 Luz naranja: menos de 80%
+📌 Luz verde: más de 80%
+📌 Naranja parpadeando: cargar dispositivo
+📌 Retira el Power Bank al completar la carga
+📌 Evita exposición a luz solar directa
+📌 Si no se usa por 3 meses, mantener al 50% de carga
+
+Disponibilidad y envíos:
+📦 Contraentrega en Trujillo
+🚚 Envíos a provincia: Shalom u Olva
+⏱️ Disponibilidad 24h
+
+Precio especial:
+🏷️ Llévate 2 por S/180`,
+    imagenes:["images/producto3.png","images/producto3_2.png","images/producto3_3.png","images/producto3_4.png","images/producto3_5.png"]
+  },
+  {
+    id:4,
+    nombre:"AIRPODS MAX PLATEADO", 
+    precio:"S/.200.00",  
+    marca:"Apple", 
+    descripcion:`🎧 AirPods Max Blanco - Sonido premium en otro nivel 🔥
+
+✅ Cancelación de ruido mejorada
+✅ Audio espacial inmersivo
+✅ Compatible con iPhone, iPad, Mac y Apple TV
+✅ Hasta 20 horas de batería
+✅ Traducción en Vivo y Reconocimiento de Conversación
+✅ Audio Adaptativo y modo Ambiente
+✅ USB-C y conexión súper rápida
+✅ Diseño premium y máxima comodidad
+
+📦 Producto nuevo, sellado y con garantía
+🚚 Entregas rápidas
+
+¡Lleva tu música, series y juegos a otro nivel! 🎶`,
+    imagenes:["images/producto4.png","images/producto4_2.png","images/producto4_3.png","images/producto4_4.png","images/producto4_5.png"]
+  },
+  {
+    id:5,
+    nombre:"AURICULARES INALÁMBRICOS HP H23A COLOR CREMA", 
+    precio:"S/.75.00", 
+    marca:"HP", 
+    descripcion:`🎧 AURICULARES INALÁMBRICOS HP H23A COLOR CREMA 📜🔥
+
+✅ Tecnología Bluetooth 5.4 para una conexión rápida y estable
+✅ Sonido estéreo de alta calidad para música y llamadas
+✅ Emparejamiento automático al abrir el estuche de carga
+✅ Hasta 30 horas de autonomía total con el estuche de carga
+✅ Hasta 4.5 horas de uso continuo con una sola carga (al 70% de volumen).
+✅ Micrófono incorporado para llamadas manos libres
+✅ Carga rápida mediante puerto USB Tipo-C
+✅ Tiempo de carga aproximado: 2 horas.
+✅ Ultraligeros, con solo 3.2 g de peso por auricular
+✅ Alcance inalámbrico: 15 metros
+✅ Estuche compacto para transportar y recargar fácilmente
+✅ Excelente equilibrio entre comodidad, rendimiento y duración de batería
+
+📦 Producto nuevo, sellado y con garantía
+🚚 Entregas rápidas
+
+¡Lleva tu música, series y juegos a otro nivel! 🎶`,
+    imagenes:["images/producto5.png","images/producto5_2.png","images/producto5_3.png","images/producto5_4.png","images/producto5_5.png"]
+  },
+  {
+    id:6,
+    nombre:"CABLE “USB-C” A “LIGHTNING” PARA IPHONE", 
+    precio:"S/.30.00", 
+    marca:"Apple", 
+    descripcion:`🍏 CABLE “USB-C” A “LIGHTNING” PARA IPHONE 🍏
+
+✅ Compatible con iPhone, iPad y otros dispositivos con puerto Lightning
+✅ Longitud de 1 metro, ideal para uso diario 📏
+✅ Soporta carga rápida de hasta 20W y superiores ⚡🔋
+✅ Transferencia de datos rápida y estable
+✅ Material resistente para mayor durabilidad 💪
+✅ Conector USB-C a Lightning de ajuste seguro
+✅ Producto genérico certificado 💡
+✅ Ideal para cargar en casa, oficina o automóvil 🚗
+
+📦 Producto nuevo, sellado y con garantía
+🚚 Entregas rápidas
+
+¡No te quedes sin bateria ⚡🔋`,
+    imagenes:["images/producto6.png","images/producto6_2.png","images/producto6_3.png","images/producto6_4.png","images/producto6_5.png"]
+  },
+  {
+    id:7,
+    nombre:"CABLE “USB-C” A “USB-C” PARA IPHONE", 
+    precio:"S/.35.00", 
+    marca:"Apple", 
+    descripcion:`🍏 CABLE “USB-C” A “USB-C” PARA IPHONE 🍏
+
+✅ Compatible con iPhone y Andorid
+✅ Longitud de 1 metro, ideal para uso diario 📏
+✅ Soporta carga rápida de hasta 20W y superiores ⚡🔋
+✅ Transferencia de datos rápida y estable
+✅ Material resistente para mayor durabilidad 💪
+✅ Conector USB-C a USB-C de ajuste seguro
+✅ Producto certificado 💡
+✅ Ideal para cargar en casa, oficina o automóvil 🚗
+
+📦 Producto nuevo, sellado y con garantía
+🚚 Entregas rápidas
+
+¡No te quedes sin bateria ⚡🔋`,
+    imagenes:["images/producto7.png","images/producto7_2.png","images/producto7_3.png","images/producto7_4.png","images/producto7_5.png"]
+  },
+  {
+    id:8,
+    nombre:"CABLE “USB” A “LIGHTNING” PARA IPHONE", 
+    precio:"S/.20.00", 
+    marca:"Apple", 
+    descripcion:`🍏 CABLE “USB” A “LIGHTNING” PARA IPHONE 🍏
+
+✅ Compatible con iPhone
+✅ Longitud de 1 metro, ideal para uso diario 📏
+✅ Soporta carga rápida de hasta 20W y superiores ⚡🔋
+✅ Transferencia de datos rápida y estable
+✅ Material resistente para mayor durabilidad 💪
+✅ Conector USB a Lightning de ajuste seguro
+✅ Ideal para cargar en casa, oficina o automóvil 🚗
+
+📦 Producto nuevo, sellado y con garantía
+🚚 Entregas rápidas
+
+¡No te quedes sin bateria ⚡🔋`,
+    imagenes:["images/producto8.png","images/producto8_2.png"]
+  },
+  {
+    id:9,
+    nombre:"BASE DE CARGA INALÁMBRICA 3 EN 1 PLEGABLE", 
+    precio:"S/.30.00", 
+    marca:"MINGMAI", 
+    descripcion:`⚡ BASE DE CARGA INALÁMBRICA 3 EN 1 PLEGABLE - COMPATIBLE CON APPLE Y ANDROID 📱⌚🎧
+
+¡Carga todos tus dispositivos en un solo lugar! ⚡📱⌚🎧
+
+Estación de carga inalámbrica 3 en 1, plegable y moderna, ideal para Celulares, Relojes y audífonos compatibles con carga inalámbrica.
+
+✅ Carga 3 dispositivos al mismo tiempo
+✅ Compatible con Apple y Android
+✅ Compatible con Relojes
+✅ Base plegable, fácil de llevar y guardar
+✅ Carga inalámbrica rápida y práctica
+✅ Puerto Tipo C
+✅ Diseño moderno, compacto y elegante
+✅ Ideal para escritorio, dormitorio, oficina o viajes
+✅ Incluye cable de carga Tipo C
+
+📌 Indicación:
+Para una mejor experiencia de carga rápida, se recomienda usar cargador de 18W a más, como indica el manual del producto.
+
+🚚 Pago contra entrega en Trujillo 📍
+Puedes revisar y verificar que todo esté funcionando correctamente y pagas en el momento 👍
+
+Envios a todo el Peru
+
+📩 Escríbeme por DM y separa la tuya`,
+    imagenes:["images/producto9.png","images/producto9_2.png","images/producto9_3.png","images/producto9_4.png","images/producto9_5.png","images/producto9_6.png","images/producto9_7.png"]  
+  },
+  {
+    id:10,
+    nombre:"AUDÍFONOS INALÁMBRICOS PRO 6 BLUETOOTH COLOR BLANCO", 
+    precio:"S/.20.00", 
+    marca:"PRO 6", 
+    descripcion:`🎧 AUDÍFONOS INALÁMBRICOS PRO 6 BLUETOOTH - BLANCO ⬜🎧
+
+¡Disfruta tu música sin cables y con excelente sonido! 🔥
+Ideales para escuchar música, ver videos, jugar y hacer llamadas 📱🎶
+
+✅ Sonido nítido y potente
+✅ Bluetooth 5.1 compatible con iPhone y Android
+✅ Control táctil inteligente
+✅ Micrófono incorporado para llamadas
+✅ Diseño cómodo, ligero y moderno
+✅ 2.5 hrs. de reproducción continua (Hasta 5 horas con estuche)
+✅ Incluye estuche de carga inalámbrica 🔋
+Perfectos para el uso diario, gym, trabajo, estudios o viajes 🎧✨
+
+🚚 Pago contra entrega en Trujillo 📍
+Puedes revisar y verificar que todo esté funcionando correctamente y pagas en el momento 👍 🎧
+
+📩 Escríbeme por DM y separa los tuyos antes que se agoten 🔥`,
+    imagenes:["images/producto10.png","images/producto10_2.png","images/producto10_3.png","images/producto10_4.png","images/producto10_5.png"]
+  },
+  {
+    id:11,
+    nombre:"AUDÍFONOS INALÁMBRICOS PRO 6S BLUETOOTH CON CANCELACIÓN DE RUIDO", 
+    precio:"S/.30.00", 
+    marca:"PRO 6S", 
+    descripcion:`🎧 AUDÍFONOS INALÁMBRICOS PRO 6S BLUETOOTH CON CANCELACIÓN DE RUIDO ⬜🎧
+
+¡Disfruta tu música sin cables y con excelente sonido! 🔥
+Ideales para escuchar música, ver videos, jugar y hacer llamadas 📱🎶
+
+✅ Sonido nítido y potente
+✅ Bluetooth 5.3 compatible con iPhone y Android
+✅ Control táctil inteligente
+✅ Micrófono incorporado para llamadas
+✅ Diseño cómodo, ligero y moderno
+✅ 4 hrs. de reproducción continua (Hasta 5 horas con estuche)
+✅ Incluye estuche de carga inalámbrica 🔋
+Perfectos para el uso diario, gym, trabajo, estudios o viajes 🎧✨
+
+🚚 Pago contra entrega en Trujillo 📍
+Puedes revisar y verificar que todo esté funcionando correctamente y pagas en el momento 👍 🎧
+
+📩 Escríbeme por DM y separa los tuyos antes que se agoten 🔥`,
+    imagenes:["images/producto11.png","images/producto11_2.png","images/producto11_3.png","images/producto11_4.png","images/producto11_5.png"]
+  }
+];
+
+const urlParams = new URLSearchParams(window.location.search);
+const id = parseInt(urlParams.get('id'));
+const producto = productos.find(p => p.id === id);
+
+const container = document.getElementById('detalle-container');
+
+if(producto){
+  container.innerHTML = `
+    <div class="detalle-producto">
+      <div class="detalle-imagenes">
+        <img id="main-image" src="${producto.imagenes[0]}" alt="${producto.nombre}" class="imagen-principal" draggable="false" oncontextmenu="return false;">
+        <div class="miniaturas">
+          ${producto.imagenes.map((img, index) => `<img src="${img}" class="miniatura" data-index="${index}" draggable="false" oncontextmenu="return false;">`).join('')}
+        </div>
+      </div>
+
+      <div class="detalle-info">
+        <h2>${producto.nombre}</h2>
+        <p class="precio">${producto.precio}</p>
+        <p><strong>Marca:</strong> ${producto.marca}</p>
+        <p><strong>Descripción:</strong></p>
+        <p class="descripcion-text">${producto.descripcion}</p>
+        <p><strong>Categorías:</strong> <span class="categorias-text">Electrónica, Audio y Video, Audífonos</span></p>
+        <p class="mensaje-wsp">Si deseas este producto, contáctanos por WhatsApp para coordinar tu compra:</p>
+
+        <a href="https://wa.me/51993209875?text=Hola!%20Quiero%20comprar%20este%20producto:%20${encodeURIComponent(producto.nombre)}" target="_blank" class="whatsapp-detail">
+          <img src="images/whatsapp-icon.png" alt="WhatsApp" draggable="false" oncontextmenu="return false;">
+        </a>
+
+        <h3>Especificaciones</h3>
+        <table>
+          <tr><td>Marca</td><td>${producto.marca}</td></tr>
+          <tr><td>Modelo</td><td>....</td></tr>
+          <tr><td>Tamaño</td><td>....</td></tr>
+        </table>
+      </div>
+    </div>
+  `;
+
+  const mainImage = document.getElementById('main-image');
+
+  document.querySelectorAll('.miniatura').forEach(thumb => {
+    thumb.addEventListener('click', () => {
+      mainImage.src = thumb.getAttribute('src');
+    });
+  });
+
+  bloquearImagenes();
+} else {
+  container.innerHTML = `
+    <div class="detalle-info">
+      <h2>Producto no encontrado</h2>
+      <p>No se encontró información para este producto.</p>
+    </div>
+  `;
+}
+
+function bloquearImagenes() {
+  document.querySelectorAll('img').forEach(img => {
+    img.setAttribute('draggable', 'false');
+    img.setAttribute('oncontextmenu', 'return false');
+
+    img.addEventListener('dragstart', e => {
+      e.preventDefault();
+    });
+
+    img.addEventListener('contextmenu', e => {
+      e.preventDefault();
+    });
+  });
+}
+
+document.addEventListener('contextmenu', event => {
+  event.preventDefault();
+});
+
+document.addEventListener('dragstart', event => {
+  if (event.target.tagName === 'IMG') {
+    event.preventDefault();
+  }
+});
+
+document.addEventListener('keydown', function(e) {
+  if (
+    e.key === 'F12' ||
+    (e.ctrlKey && e.shiftKey && e.key.toLowerCase() === 'i') ||
+    (e.ctrlKey && e.shiftKey && e.key.toLowerCase() === 'j') ||
+    (e.ctrlKey && e.key.toLowerCase() === 'u') ||
+    (e.ctrlKey && e.key.toLowerCase() === 's')
+  ) {
+    e.preventDefault();
+    return false;
+  }
+});
+</script>
+
+</body>
+</html>
